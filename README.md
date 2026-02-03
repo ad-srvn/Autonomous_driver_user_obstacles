@@ -1,4 +1,4 @@
-# 🧠 RL-Based Top-Down Autonomous Car (2D)
+# RL-Based Top-Down Autonomous Car (2D)
 
 A **steer-only**, **top-down 2D autonomous driving simulator** built with  
 **Gymnasium + Stable-Baselines3 + Pygame**.
@@ -11,7 +11,7 @@ The agent drives forward at a constant speed and learns to:
 
 ---
 
-## 🎮 Environment Features
+## Environment Features
 - Continuous steering control (no throttle, brake, or reverse)
 - Scrolling road (camera follows the car)
 - LIDAR-style perception rays
@@ -21,7 +21,7 @@ The agent drives forward at a constant speed and learns to:
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 ```
 topdown_rl_car/
 ├── car_env.py        # Gymnasium environment (steer-only)
@@ -34,7 +34,7 @@ topdown_rl_car/
 
 ---
 
-## 🛠️ Installation
+## Installation
 
 ### Create and activate environment
 ```bash
@@ -56,7 +56,7 @@ export MKL_NUM_THREADS=1
 
 ---
 
-## 🧪 Test the Environment (no RL)
+## Test the Environment (no RL)
 ```bash
 python quick_test.py
 ```
@@ -69,7 +69,7 @@ Expected:
 
 ---
 
-## 🏋️ Train the Agent
+## Train the Agent
 ```bash
 python train.py
 ```
@@ -86,7 +86,7 @@ http://localhost:6006
 
 ---
 
-## 🚗 Evaluate the Trained Agent
+## Evaluate the Trained Agent
 ```bash
 python eval.py
 ```
@@ -95,12 +95,8 @@ A Pygame window will open showing the trained policy driving and avoiding obstac
 
 ---
 
-## 📌 Notes
+## Notes
 - Any change to the observation or action space requires retraining
 - Trained models and TensorBoard logs are intentionally excluded from GitHub
 - The environment is compatible with PPO and other continuous-control algorithms
 
----
-
-## 📄 License
-MIT License
