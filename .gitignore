@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# RL artifacts
+runs_car/
+*.zip
+*.pkl
+
+# OS junk
+.DS_Store
+
+# Conda / venv
+.env
+.venv
+
